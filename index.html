@@ -1,0 +1,1418 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carnaval Show — Детские праздники в Бишкеке · Аниматоры · Шоу-программы</title>
+<meta name="description" content="Carnaval Show — организация детских праздников в Бишкеке. Аниматоры, шоу-программы, оформление, дни рождения, выпускные. Индивидуальный подход, 15+ лет опыта.">
+<meta name="keywords" content="Carnaval Show, детские праздники Бишкек, аниматоры Бишкек, шоу программы Бишкек, организация праздников Бишкек, день рождения ребенка Бишкек, выпускной Бишкек">
+<meta name="author" content="Fountaine.kg | @Fountaine_AI">
+<meta property="og:title" content="Carnaval Show — Детские праздники в Бишкеке">
+<meta property="og:description" content="Организация детских праздников, аниматоры, шоу-программы, оформление. 15+ лет опыта. Бишкек.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://carnavalshow.kg">
+<meta property="og:image" content="https://lindy.nyc3.digitaloceanspaces.com/user-content/prod/owners/6a252d24b60455a07b61772c/attachments/ae4639b4-183d-4faa-819f-a6bc152059f9-openai-image-mhihqicujf-0.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=DO00QNZAZRRRMG9PUNE4%2F20260611%2Fnyc3%2Fs3%2Faws4_request&X-Amz-Date=20260611T191924Z&X-Amz-Expires=86400&X-Amz-Signature=797237ea4a3344cc2a27b3ae5ec6ef0ec22af9cd85a0472ded1efa1aac98b415&X-Amz-SignedHeaders=host&x-id=GetObject">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --hot-pink: #FF1493;
+  --coral: #FF6B6B;
+  --orange: #FF6B35;
+  --gold: #FFD700;
+  --purple: #6B2D5C;
+  --deep-purple: #4A1A3D;
+  --cream: #FFF5F7;
+  --paper: #FFFAFC;
+  --charcoal: #2D2424;
+  --stone: #8A7E7E;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: var(--paper);
+  color: var(--charcoal);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4 { font-family: 'Noto Serif', serif; }
+
+/* THEATER CURTAIN SPLASH SCREEN */
+.splash-screen {
+  position: fixed;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: #1a0a0a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  animation: splashFadeOut 0.8s ease-in-out 3.2s forwards;
+  overflow: hidden;
+}
+
+.curtain-left, .curtain-right {
+  position: absolute;
+  top: 0;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(90deg, #8B0000 0%, #C41E3A 50%, #8B0000 100%);
+  clip-path: polygon(0 0, 100% 0, 85% 100%, 0 100%);
+  animation: curtainOpen 1.5s ease-in-out forwards;
+}
+
+.curtain-left {
+  left: 0;
+  animation: curtainOpenLeft 1.5s ease-in-out forwards;
+}
+
+.curtain-right {
+  right: 0;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 15% 100%);
+  animation: curtainOpenRight 1.5s ease-in-out forwards;
+}
+
+.curtain-tassel {
+  position: absolute;
+  width: 30px;
+  height: 60px;
+  background: linear-gradient(180deg, #FFD700 0%, #E6C200 100%);
+  border-radius: 0 0 50% 50%;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.curtain-left .curtain-tassel { left: 48%; }
+.curtain-right .curtain-tassel { right: 48%; }
+
+@keyframes curtainOpenLeft {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}
+
+@keyframes curtainOpenRight {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(100%); }
+}
+
+.splash-spotlight {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(255,215,0,0.3) 0%, transparent 70%);
+  border-radius: 50%;
+  animation: spotlightPulse 1.5s ease-in-out;
+}
+
+@keyframes spotlightPulse {
+  0% { transform: scale(0.5); opacity: 0; }
+  50% { opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.splash-content {
+  text-align: center;
+  z-index: 10;
+  animation: splashScale 1.2s ease-out 0.3s forwards;
+  opacity: 0;
+}
+
+.splash-logo {
+  font-size: 80px;
+  margin-bottom: 20px;
+  animation: splashBounce 1s ease-in-out 0.5s forwards;
+  opacity: 0;
+}
+
+.splash-text {
+  font-family: 'Noto Serif', serif;
+  font-size: 48px;
+  color: var(--gold);
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 16px;
+  animation: splashFadeIn 1s ease-out 0.8s forwards;
+  opacity: 0;
+  text-shadow: 0 0 20px rgba(255,215,0,0.5);
+}
+
+.splash-credit {
+  font-size: 14px;
+  color: rgba(255,255,255,0.8);
+  letter-spacing: 1px;
+  animation: splashFadeIn 1s ease-out 1.2s forwards;
+  opacity: 0;
+}
+
+.splash-credit a {
+  color: var(--gold);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.splash-credit a:hover { color: #FFF5B3; }
+
+.splash-confetti {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background: var(--gold);
+  animation: confettiFall 2s ease-in forwards;
+}
+
+@keyframes confettiFall {
+  0% { transform: translateY(-400px) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(400px) rotate(720deg); opacity: 0; }
+}
+
+@keyframes splashScale {
+  0% { transform: scale(0.8); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes splashBounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+@keyframes splashFadeIn {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+@keyframes splashFadeOut {
+  0% { opacity: 1; }
+  100% { opacity: 0; pointer-events: none; }
+}
+
+/* HERO BG */
+.hero-bg {
+  background: linear-gradient(135deg, #FF1493 0%, #E83E8C 30%, #6B2D5C 70%, #4A1A3D 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-bg::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 20% 20%, rgba(255, 215, 0, 0.15) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 80%, rgba(255, 107, 53, 0.1) 0%, transparent 40%);
+}
+
+.confetti {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  animation: confettiFall 8s linear infinite;
+}
+
+.divider-gold {
+  display: flex; align-items: center; justify-content: center; gap: 16px; margin: 24px 0;
+}
+.divider-gold::before, .divider-gold::after {
+  content: ''; width: 60px; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+.divider-icon { color: var(--gold); font-size: 14px; }
+
+.text-gold-gradient {
+  background: linear-gradient(135deg, var(--gold), #FFF5B3);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+}
+
+.glass-card {
+  background: rgba(255,255,255,0.85); backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 215, 0, 0.2); transition: all 0.4s ease;
+  border-radius: 20px;
+}
+.glass-card:hover {
+  border-color: var(--gold); transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(107, 45, 92, 0.1);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--hot-pink), var(--purple));
+  color: white; font-weight: 700; transition: all 0.3s ease; border: none; letter-spacing: 0.5px;
+  cursor: pointer;
+}
+.btn-primary:hover {
+  transform: translateY(-2px); box-shadow: 0 8px 25px rgba(255, 20, 147, 0.35);
+}
+
+.btn-gold {
+  background: linear-gradient(135deg, var(--gold), #E6C200);
+  color: var(--deep-purple); font-weight: 700; transition: all 0.3s ease; border: none;
+  cursor: pointer;
+}
+.btn-gold:hover {
+  transform: translateY(-2px); box-shadow: 0 8px 25px rgba(255, 215, 0, 0.4);
+}
+
+.btn-outline {
+  border: 2px solid var(--gold); color: var(--gold); background: transparent;
+  transition: all 0.3s ease; font-weight: 600;
+  cursor: pointer;
+}
+.btn-outline:hover {
+  background: var(--gold); color: var(--deep-purple); transform: translateY(-2px);
+}
+
+.fade-in {
+  opacity: 0; transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.fade-in.visible { opacity: 1; transform: translateY(0); }
+
+.service-card {
+  background: white; border: 1px solid rgba(255, 20, 147, 0.1);
+  border-radius: 20px; padding: 32px; text-align: center; transition: all 0.4s ease;
+}
+.service-card:hover {
+  border-color: var(--hot-pink);
+  box-shadow: 0 8px 30px rgba(255, 20, 147, 0.08); transform: translateY(-4px);
+}
+
+.show-card {
+  background: white; border: 1px solid rgba(255, 215, 0, 0.15);
+  border-radius: 20px; overflow: hidden; transition: all 0.4s ease;
+}
+.show-card:hover {
+  border-color: var(--gold);
+  box-shadow: 0 12px 40px rgba(107, 45, 92, 0.08); transform: translateY(-4px);
+}
+
+.review-card {
+  background: white; border: 1px solid rgba(255, 20, 147, 0.08);
+  border-radius: 16px; padding: 32px; position: relative; transition: all 0.4s ease;
+}
+.review-card:hover {
+  border-color: var(--hot-pink); transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(107, 45, 92, 0.05);
+}
+.review-card::before {
+  content: '"'; font-family: 'Noto Serif', serif; font-size: 64px;
+  color: var(--hot-pink); opacity: 0.15; position: absolute;
+  top: 8px; left: 20px; line-height: 1;
+}
+
+.open-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 8px 20px; border-radius: 50px; font-size: 14px; font-weight: 700;
+  background: rgba(74, 124, 89, 0.15); border: 1px solid #4A7C59; color: #2D6A4F;
+}
+
+.open-badge .pulse-dot {
+  width: 8px; height: 8px; border-radius: 50%;
+  background: #22C55E;
+  animation: statusPulse 2s ease-in-out infinite;
+}
+
+@keyframes statusPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.booking-form {
+  background: white; border: 1px solid rgba(255, 20, 147, 0.15);
+  border-radius: 20px; padding: 40px;
+  box-shadow: 0 20px 60px rgba(107, 45, 92, 0.06);
+}
+
+.booking-form input, .booking-form select, .booking-form textarea {
+  background: var(--cream); border: 1px solid rgba(255, 20, 147, 0.15);
+  border-radius: 12px; padding: 14px 18px; color: var(--charcoal); width: 100%;
+  transition: all 0.3s ease; font-family: 'Montserrat', sans-serif;
+}
+.booking-form input:focus, .booking-form select:focus, .booking-form textarea:focus {
+  outline: none; border-color: var(--hot-pink);
+  box-shadow: 0 0 0 3px rgba(255, 20, 147, 0.1);
+}
+
+.navbar {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 50;
+  padding: 16px 0; transition: all 0.4s ease;
+}
+.navbar.scrolled {
+  background: rgba(255, 250, 252, 0.95); backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(255, 20, 147, 0.1); padding: 10px 0;
+}
+
+.fountaine-badge {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 6px 14px; border-radius: 50px;
+  font-size: 11px; font-weight: 600;
+  color: var(--hot-pink);
+  background: rgba(255, 20, 147, 0.08);
+  border: 1px solid rgba(255, 20, 147, 0.2);
+  text-decoration: none; transition: all 0.3s ease;
+  letter-spacing: 0.5px;
+}
+
+.fountaine-badge:hover {
+  background: rgba(255, 20, 147, 0.15);
+  border-color: var(--hot-pink);
+  transform: translateY(-1px);
+}
+
+.fountaine-badge i { font-size: 13px; }
+
+.mobile-sticky { display: none; }
+
+.gallery-item {
+  position: relative; overflow: hidden; border-radius: 16px;
+  aspect-ratio: 4/3;
+  display: flex; align-items: center; justify-content: center;
+  transition: all 0.5s ease; cursor: pointer;
+}
+.gallery-item:hover { transform: scale(1.03); }
+.gallery-item img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: all 0.5s ease;
+}
+.gallery-item:hover img { transform: scale(1.1); }
+.gallery-item .label {
+  position: absolute; bottom: 0; left: 0; right: 0; padding: 16px;
+  background: linear-gradient(transparent, rgba(0,0,0,0.7));
+  font-family: 'Noto Serif', serif; font-size: 16px; color: white;
+}
+
+.tag {
+  display: inline-block; background: rgba(255, 20, 147, 0.08);
+  color: var(--hot-pink); padding: 6px 14px; border-radius: 50px;
+  font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px;
+}
+
+.discount-badge {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 10px 20px; border-radius: 50px;
+  font-size: 14px; font-weight: 700;
+  background: linear-gradient(135deg, var(--gold), #E6C200);
+  color: var(--deep-purple);
+}
+
+/* WHATSAPP BUTTON - DESKTOP */
+.whatsapp-btn-desktop {
+  position: fixed; left: 24px; bottom: 24px;
+  width: 60px; height: 60px; border-radius: 50%;
+  background: linear-gradient(135deg, #25D366, #20BA5A);
+  display: flex; align-items: center; justify-content: center;
+  z-index: 40; box-shadow: 0 8px 24px rgba(37, 211, 102, 0.35);
+  transition: all 0.3s ease; text-decoration: none; color: white; font-size: 28px;
+}
+.whatsapp-btn-desktop:hover {
+  transform: scale(1.1);
+  box-shadow: 0 12px 32px rgba(37, 211, 102, 0.5);
+}
+
+.fountaine-footer {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 8px 20px; border-radius: 50px;
+  font-size: 13px; font-weight: 600;
+  color: var(--gold);
+  background: rgba(255, 215, 0, 0.1);
+  border: 1px solid rgba(255, 215, 0, 0.2);
+  text-decoration: none; transition: all 0.3s ease;
+}
+
+.fountaine-footer:hover {
+  background: rgba(255, 215, 0, 0.2);
+  border-color: var(--gold);
+}
+
+.rating-counter { font-variant-numeric: tabular-nums; }
+
+.price-tag {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--hot-pink), var(--coral));
+  color: white;
+  padding: 8px 16px;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.animator-card {
+  background: white;
+  border: 1px solid rgba(255, 20, 147, 0.1);
+  border-radius: 16px;
+  overflow: hidden;
+  transition: all 0.4s ease;
+  text-align: center;
+}
+
+.animator-card:hover {
+  border-color: var(--hot-pink);
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(255, 20, 147, 0.1);
+}
+
+.animator-avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--hot-pink), var(--purple));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48px;
+  margin: 20px auto;
+}
+
+.process-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.process-number {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--hot-pink), var(--purple));
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.faq-item {
+  background: white;
+  border: 1px solid rgba(255, 20, 147, 0.1);
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.faq-item:hover {
+  border-color: var(--hot-pink);
+  box-shadow: 0 4px 16px rgba(255, 20, 147, 0.08);
+}
+
+.faq-question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+  color: var(--purple);
+}
+
+.faq-icon {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease;
+}
+
+.faq-item.active .faq-icon {
+  transform: rotate(180deg);
+}
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+  color: var(--stone);
+  margin-top: 0;
+}
+
+.faq-item.active .faq-answer {
+  max-height: 500px;
+  margin-top: 16px;
+}
+
+.package-card {
+  background: white;
+  border: 2px solid rgba(255, 20, 147, 0.1);
+  border-radius: 20px;
+  padding: 32px;
+  text-align: center;
+  transition: all 0.4s ease;
+  position: relative;
+}
+
+.package-card.featured {
+  border-color: var(--gold);
+  transform: scale(1.05);
+  box-shadow: 0 20px 60px rgba(255, 215, 0, 0.15);
+}
+
+.package-card:hover {
+  border-color: var(--hot-pink);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(107, 45, 92, 0.1);
+}
+
+.package-card.featured:hover {
+  transform: scale(1.05) translateY(-4px);
+}
+
+.package-badge {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(135deg, var(--gold), #E6C200);
+  color: var(--deep-purple);
+  padding: 6px 16px;
+  border-radius: 50px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.package-list {
+  text-align: left;
+  margin: 24px 0;
+}
+
+.package-list li {
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255, 20, 147, 0.05);
+  color: var(--stone);
+  font-size: 14px;
+}
+
+.package-list li:last-child {
+  border-bottom: none;
+}
+
+.package-list li::before {
+  content: '✓ ';
+  color: var(--hot-pink);
+  font-weight: 700;
+  margin-right: 8px;
+}
+
+@media (max-width: 768px) {
+  .whatsapp-btn-desktop { display: none; }
+  .mobile-sticky {
+    display: flex; position: fixed; bottom: 0; left: 0; right: 0;
+    z-index: 100; background: rgba(255, 250, 252, 0.98);
+    backdrop-filter: blur(16px);
+    border-top: 1px solid rgba(255, 20, 147, 0.15);
+    padding: 12px 8px; gap: 8px;
+  }
+  .mobile-sticky a {
+    flex: 1; text-align: center; padding: 12px 8px; border-radius: 12px;
+    font-size: 12px; font-weight: 700; text-decoration: none;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
+  }
+  .booking-form { padding: 24px; }
+  .navbar { padding: 12px 0; }
+  .fountaine-badge { font-size: 10px; padding: 4px 10px; }
+  .package-card.featured { transform: scale(1); }
+  .package-card.featured:hover { transform: translateY(-4px); }
+}
+
+@media (max-width: 480px) {
+  .hero-title { font-size: 48px !important; }
+  .mobile-sticky a { font-size: 11px; padding: 10px 6px; }
+}
+</style>
+</head>
+<body>
+
+<!-- THEATER CURTAIN SPLASH SCREEN -->
+<div class="splash-screen" id="splashScreen">
+  <div class="curtain-left">
+    <div class="curtain-tassel"></div>
+  </div>
+  <div class="curtain-right">
+    <div class="curtain-tassel"></div>
+  </div>
+  <div class="splash-spotlight"></div>
+  <div class="splash-content">
+    <div class="splash-logo">🎪🎭✨</div>
+    <div class="splash-text">Carnaval Show</div>
+    <div class="splash-credit">
+      <a href="https://www.instagram.com/fountaine_ai/" target="_blank">
+        <i class="fab fa-instagram"></i> Created by @Fountaine_AI
+      </a>
+    </div>
+  </div>
+  <div class="splash-confetti" style="top:20%;left:15%;animation-delay:0.5s;"></div>
+  <div class="splash-confetti" style="top:30%;left:45%;animation-delay:1s;"></div>
+  <div class="splash-confetti" style="top:25%;left:70%;animation-delay:1.5s;"></div>
+  <div class="splash-confetti" style="top:35%;left:85%;animation-delay:0.8s;"></div>
+  <div class="splash-confetti" style="top:40%;left:30%;animation-delay:1.3s;"></div>
+</div>
+
+<!-- WHATSAPP BUTTON - DESKTOP -->
+<a href="https://wa.me/996771631771?text=Привет!%20Хочу%20заказать%20праздник" target="_blank" class="whatsapp-btn-desktop" title="Написать в WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- NAVBAR -->
+<nav id="navbar" class="navbar">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2">
+        <span class="text-2xl">🎪🎭✨</span>
+        <span class="text-xl sm:text-2xl font-bold font-['Noto_Serif'] text-white tracking-wider" id="navLogo">Carnaval Show</span>
+      </a>
+      <div class="hidden md:flex items-center gap-6">
+        <a href="#about" class="text-sm text-white hover:text-[var(--gold)] transition-colors uppercase tracking-widest font-medium">О нас</a>
+        <a href="#services" class="text-sm text-white hover:text-[var(--gold)] transition-colors uppercase tracking-widest font-medium">Услуги</a>
+        <a href="#shows" class="text-sm text-white hover:text-[var(--gold)] transition-colors uppercase tracking-widest font-medium">Шоу</a>
+        <a href="#pricing" class="text-sm text-white hover:text-[var(--gold)] transition-colors uppercase tracking-widest font-medium">Цены</a>
+        <a href="#booking" class="btn-gold px-5 py-2.5 rounded-lg text-sm uppercase tracking-wider">Заказать праздник</a>
+        <a href="https://www.instagram.com/fountaine_ai/" target="_blank" class="fountaine-badge">
+          <i class="fab fa-instagram"></i> @Fountaine_AI
+        </a>
+      </div>
+      <button id="mobileMenuBtn" class="md:hidden text-white text-2xl">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden mt-4 pb-4 space-y-3">
+      <a href="#about" class="block text-white hover:text-[var(--gold)] py-2 font-medium">О нас</a>
+      <a href="#services" class="block text-white hover:text-[var(--gold)] py-2 font-medium">Услуги</a>
+      <a href="#shows" class="block text-white hover:text-[var(--gold)] py-2 font-medium">Шоу</a>
+      <a href="#pricing" class="block text-white hover:text-[var(--gold)] py-2 font-medium">Цены</a>
+      <a href="#booking" class="btn-gold block text-center px-5 py-3 rounded-lg">Заказать праздник</a>
+      <a href="https://www.instagram.com/fountaine_ai/" target="_blank" class="fountaine-badge mx-auto w-fit">
+        <i class="fab fa-instagram"></i> @Fountaine_AI
+      </a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero-bg min-h-screen flex items-center relative pt-20">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+    <div class="text-center">
+      <div class="mb-4">
+        <span class="discount-badge inline-flex mb-4">
+          <i class="fas fa-gift"></i>
+          Именинникам скидка 15%
+        </span>
+      </div>
+      <div class="mb-4">
+        <span class="tag"><i class="fas fa-star mr-1"></i>15+ лет опыта</span>
+      </div>
+      <h1 class="hero-title text-5xl md:text-7xl lg:text-8xl font-bold font-['Noto_Serif'] text-white mb-3 tracking-wide">
+        Carnaval Show 🎪
+      </h1>
+      <p class="text-xl md:text-2xl text-[var(--gold)] font-light font-['Noto_Serif'] italic mb-2">Детские праздники в Бишкеке</p>
+      <div class="divider-gold"><span class="divider-icon"><i class="fas fa-star"></i></span></div>
+      <p class="text-lg md:text-xl text-white/80 max-w-2xl mx-auto mb-6 leading-relaxed">
+        Аниматоры, шоу-программы, оформление и волшебная атмосфера<br>
+        для детей от 2 до 14 лет. Праздник, который запомнят навсегда!
+      </p>
+      <div class="flex items-center justify-center gap-4 mb-8">
+        <div class="flex items-center gap-1 text-[var(--gold)]">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <span class="text-white/70 rating-counter"><span id="ratingValue">0.0</span></span>
+        <span class="text-white/50">·</span>
+        <span class="text-white/70">500+ проведённых праздников</span>
+      </div>
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="#booking" class="btn-gold px-8 py-4 rounded-xl text-base uppercase tracking-wider">📅 Заказать праздник</a>
+        <a href="#shows" class="btn-outline px-8 py-4 rounded-xl text-base uppercase tracking-wider">Шоу-программы</a>
+      </div>
+      <div class="mt-12 flex flex-wrap justify-center gap-x-8 gap-y-2 text-sm text-white/60">
+        <span><i class="fas fa-map-marker-alt text-[var(--gold)] mr-2"></i>ул. Джунусалиева, 173</span>
+        <span><i class="fas fa-clock text-[var(--gold)] mr-2"></i>9:00–21:00 (по записи)</span>
+        <span><i class="fas fa-phone text-[var(--gold)] mr-2"></i>+996 771 631 771</span>
+        <span><i class="fab fa-instagram text-[var(--gold)] mr-2"></i>@carnavalshow.kg</span>
+      </div>
+    </div>
+  </div>
+  <div class="confetti" style="top:10%;left:15%;background:#FFD700;animation-delay:0s;"></div>
+  <div class="confetti" style="top:5%;left:45%;background:#FF6B6B;animation-delay:2s;"></div>
+  <div class="confetti" style="top:15%;left:70%;background:#FF1493;animation-delay:4s;"></div>
+  <div class="confetti" style="top:8%;left:85%;background:#FF6B35;animation-delay:1s;"></div>
+  <div class="confetti" style="top:20%;left:30%;background:#FFD700;animation-delay:3s;"></div>
+  <div class="confetti" style="top:12%;left:55%;background:#FF6B6B;animation-delay:5s;"></div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about" class="py-24 bg-[var(--paper)]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16 fade-in">
+      <span class="tag mb-4 inline-block">О нас</span>
+      <h2 class="text-4xl md:text-5xl font-bold font-['Noto_Serif'] text-[var(--purple)] mb-4">Создаём праздники с 2009</h2>
+      <div class="divider-gold"><span class="divider-icon"><i class="fas fa-star"></i></span></div>
+      <p class="text-gray-600 max-w-3xl mx-auto text-lg leading-relaxed">
+        Carnaval Show — команда профессиональных аниматоров и организаторов детских праздников в Бишкеке.
+        Мы знаем, как превратить обычный день в настоящее волшебство. Индивидуальный подход,
+        яркие шоу-программы и незабываемые эмоции — каждый раз, для каждого ребёнка.
+      </p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6 mb-12">
+      <div class="glass-card p-8 text-center fade-in">
+        <div class="w-16 h-16 rounded-2xl bg-[var(--hot-pink)] bg-opacity-10 flex items-center justify-center mx-auto mb-5">
+          <span class="text-3xl">🎭</span>
+        </div>
+        <h3 class="text-xl font-['Noto_Serif'] text-[var(--purple)] mb-2">30+ шоу-программ</h3>
+        <p class="text-gray-500 text-sm">От волшебных сказок до крутых квестов. Для любого возраста и тематики</p>
+      </div>
+      <div class="glass-card p-8 text-center fade-in">
+        <div class="w-16 h-16 rounded-2xl bg-[var(--hot-pink)] bg-opacity-10 flex items-center justify-center mx-auto mb-5">
+          <span class="text-3xl">🦸</span>
+        </div>
+        <h3 class="text-xl font-['Noto_Serif'] text-[var(--purple)] mb-2">20+ персонажей</h3>
+        <p class="text-gray-500 text-sm">Принцессы, супергерои, мультяшные герои и оригинальные аниматоры</p>
+      </div>
+      <div class="glass-card p-8 text-center fade-in">
+        <div class="w-16 h-16 rounded-2xl bg-[var(--hot-pink)] bg-opacity-10 flex items-center justify-center mx-auto mb-5">
+          <span class="text-3xl">🎨</span>
+        </div>
+        <h3 class="text-xl font-['Noto_Serif'] text-[var(--purple)] mb-2">Оформление под ключ</h3>
+        <p class="text-gray-500 text-sm">Декор, шары, фотозоны, столы — всё для атмосферы праздника</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES SECTION -->
+<section id="services" class="py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16 fade-in">
+      <span class="tag mb-4 inline-block">Услуги</span>
+      <h2 class="text-4xl md:text-5xl font-bold font-['Noto_Serif'] text-[var(--purple)] mb-4">Всё для вашего праздника</h2>
+      <div class="divider-gold"><span class="divider-icon"><i class="fas fa-star"></i></span></div>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="service-card fade-in">
+        <div class="text-4xl mb-3">🎂</div>
+        <h3 class="text-lg font-['Noto_Serif'] text-[var(--purple)] font-semibold mb-1">Дни рождения</h3>
+        <p class="text-gray-500 text-sm">Полный праздник от приглашений до прощания. Скидка 15% именинникам</p>
+      </div>
+      <div class="service-card fade-in">
+        <div class="text-4xl mb-3">🎓</div>
+        <h3 class="text-lg font-['Noto_Serif'] text-[var(--purple)] font-semibold mb-1">Выпускные</h3>
+        <p class="text-gray-500 text-sm">В детских садах и школах. Трогательно, весело и запоминающе</p>
+      </div>
+      <div class="service-card fade-in">
+        <div class="text-4xl mb-3">🎄</div>
+        <h3 class="text-lg font-['Noto_Serif'] text-[var(--purple)] font-semibold mb-1">Новогодние ёлки</h3>
+        <p class="text-gray-500 text-sm">Дед Мороз, Снегурочка, зимние квесты и сказочные программы</p>
+      </div>
+      <div class="service-card fade-in">
+        <div class="text-4xl mb-3">🎉</div>
+        <h3 class="text-lg font-['Noto_Serif'] text-[var(--purple)] font-semibold mb-1">Корпоративы с детской зоной</h3>
+        <p class="text-gray-500 text-sm">Пока родители отдыхают — дети веселятся с аниматорами</p>
+      </div>
+      <div class="service-card fade-in">
+        <div class="text-4xl mb-3">🎈</div>
+        <h3 class="text-lg font-['Noto_Serif'] text-[var(--purple)] font-semibold mb-1">Оформление и декор</h3>
+        <p class="text-gray-500 text-sm">Шары, гирлянды, фотозоны, столы — праздничная атмосфера</p>
+      </div>
+      <div class="service-card fade-in">
+        <div class="text-4xl mb-3">🎪</div>
+        <h3 class="text-lg font-['Noto_Serif'] text-[var(--purple)] font-semibold mb-1">Аниматоры на час</h3>
+        <p class="text-gray-500 text-sm">Мини-программы для небольших компаний и домашних праздников</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SHOWS SECTION -->
+<section id="shows" class="py-24 bg-[var(--paper)]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16 fade-in">
+      <span class="tag mb-4 inline-block">Шоу-программы</span>
+      <h2 class="text-4xl md:text-5xl font-bold font-['Noto_Serif'] text-[var(--purple)] mb-4">Популярные программы</h2>
+      <div class="divider-gold"><span class="divider-icon"><i class="fas fa-star"></i></span></div>
+    </div>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="show-card fade-in">
+        <div class="h-48 bg-gradient-to-br from-pink-400 to-purple-500 rounded-t-2xl flex items-center justify-center">
+          <span class="text-6xl">🎀</span>
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-['Noto_Serif'] text-[var(--purple)] mb-2">Вселенная Барби</h3>
+          <p class="text-gray-500 text-sm mb-3">Праздник моды и творчества. Мастер-классы, дефиле, игры в стиле Барби</p>
+          <div class="flex items-center gap-2 text-xs text-[var(--hot-pink)] font-semibold mb-3">
+            <i class="fas fa-clock"></i> 60–90 минут · <i class="fas fa-users"></i> до 25 детей
+          </div>
+          <span class="price-tag">от 15 000 сом</span>
+        </div>
+      </div>
+      <div class="show-card fade-in">
+        <div class="h-48 bg-gradient-to-br from-gray-700 to-black rounded-t-2xl flex items-center justify-center">
+          <span class="text-6xl">🖤</span>
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-['Noto_Serif'] text-[var(--purple)] mb-2">Вечеринка плохих девчонок</h3>
+          <p class="text-gray-500 text-sm mb-3">Активные игры с Венсдей и Харли Квинн. Для смелых девочек</p>
+          <div class="flex items-center gap-2 text-xs text-[var(--hot-pink)] font-semibold mb-3">
+            <i class="fas fa-clock"></i> 60–90 минут · <i class="fas fa-users"></i> до 25 детей
+          </div>
+          <span class="price-tag">от 15 000 сом</span>
+        </div>
+      </div>
+      <div class="show-card fade-in">
+        <div class="h-48 bg-gradient-to-br from-red-400 to-orange-500 rounded-t-2xl flex items-center justify-center">
+          <span class="text-6xl">🐞</span>
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-['Noto_Serif'] text-[var(--purple)] mb-2">Леди Баг и Супер-Кот</h3>
+          <p class="text-gray-500 text-sm mb-3">Приключения с любимыми героями. Квест, игры, спасение Парижа</p>
+          <div class="flex items-center gap-2 text-xs text-[var(--hot-pink)] font-semibold mb-3">
+            <i class="fas fa-clock"></i> 60–90 минут · <i class="fas fa-users"></i> до 25 детей
+          </div>
+          <span class="price-tag">от 15 000 сом</span>
+        </div>
+      </div>
+      <div class="show-card fade-in">
+        <div class="h-48 bg-gradient-to-br from-purple-400 to-indigo-500 rounded-t-2xl flex items-center justify-center">
+          <span class="text-6xl">🦄</span>
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-['Noto_Serif'] text-[var(--purple)] mb-2">Сказочные принцессы</h3>
+          <p class="text-gray-500 text-sm mb-3">Принцессы, пони, волшебные игры и танцы. Для маленьких мечтательниц</p>
+          <div class="flex items-center gap-2 text-xs text-[var(--hot-pink)] font-semibold mb-3">
+            <i class="fas fa-clock"></i> 60–90 минут · <i class="fas fa-users"></i> до 25 детей
+          </div>
+          <span class="price-tag">от 15 000 сом</span>
+        </div>
+      </div>
+      <div class="show-card fade-in">
+        <div class="h-48 bg-gradient-to-br from-blue-500 to-cyan-400 rounded-t-2xl flex items-center justify-center">
+          <span class="text-6xl">🦸</span>
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-['Noto_Serif'] text-[var(--purple)] mb-2">Супергеройские квесты</h3>
+          <p class="text-gray-500 text-sm mb-3">Танцевальные баттлы, спасение мира, команда супергероев</p>
+          <div class="flex items-center gap-2 text-xs text-[var(--hot-pink)] font-semibold mb-3">
+            <i class="fas fa-clock"></i> 60–90 минут · <i class="fas fa-users"></i> до 25 детей
+          </div>
+          <span class="price-tag">от 15 000 сом</span>
+        </div>
+      </div>
+      <div class="show-card fade-in">
+        <div class="h-48 bg-gradient-to-br from-yellow-400 to-orange-500 rounded-t-2xl flex items-center justify-center">
+          <span class="text-6xl">🎪</span>
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-['Noto_Serif'] text-[var(--purple)] mb-2">Большой праздник «Той»</h3>
+          <p class="text-gray-500 text-sm mb-3">2.5 часа: игровое шоу, мастерская, бумажная дискотека или мыльные пузыри</p>
+          <div class="flex items-center gap-2 text-xs text-[var(--hot-pink)] font-semibold mb-3">
+            <i class="fas fa-clock"></i> 2.5 часа · <i class="fas fa-users"></i> до 50 детей
+          </div>
+          <span class="price-tag">от 25 000 сом</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING SECTION -->
+<section id="pricing" class="py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16 fade-in">
+      <span class="tag mb-4 inline-block">Пакеты</span>
+      <h2 class="text-4xl md:text-5xl font-bold font-['Noto_Serif'] text-[var(--purple)] mb-4">Выберите идеальный пакет</h2>
+      <div class="divider-gold"><span class="divider-icon"><i class="fas fa-star"></i></span></div>
+      <p class="text-gray-600">Все пакеты включают профессиональных аниматоров и полную организацию</p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-8">
+      <!-- ЭКОНОМ -->
+      <div class="package-card fade-in">
+        <h3 class="text-2xl font-['Noto_Serif'] text-[var(--purple)] mb-2">Эконом</h3>
+        <div class="text-4xl font-bold text-[var(--hot-pink)] mb-6">
+          от 12 000 <span class="text-lg">сом</span>
+        </div>
+        <ul class="package-list">
+          <li>1 аниматор (60 минут)</li>
+          <li>Одна шоу-программа</li>
+          <li>Базовые игры и конкурсы</li>
+          <li>Музыка и звук</li>
+          <li>Для 10–15 детей</li>
+        </ul>
+        <button class="btn-primary w-full py-3 rounded-xl mt-6 uppercase tracking-wider">Выбрать</button>
+      </div>
+
+      <!-- СТАНДАРТ (FEATURED) -->
+      <div class="package-card featured fade-in">
+        <div class="package-badge">Популярный</div>
+        <h3 class="text-2xl font-['Noto_Serif'] text-[var(--purple)] mb-2">Стандарт</h3>
+        <div class="text-4xl font-bold text-[var(--gold)] mb-6">
+          от 20 000 <span class="text-lg">сом</span>
+        </div>
+        <ul class="package-list">
+          <li>2 аниматора (90 минут)</li>
+          <li>Две шоу-программы</li>
+          <li>Интерактивные игры и квесты</li>
+          <li>Оформление (шары, гирлянды)</li>
+          <li>Фотозона</li>
+          <li>Для 15–25 детей</li>
+          <li>Музыка, звук, свет</li>
+        </ul>
+        <button class="btn-gold w-full py-3 rounded-xl mt-6 uppercase tracking-wider">Выбрать</button>
+      </div>
+
+      <!-- ПРЕМИУМ -->
+      <div class="package-card fade-in">
+        <h3 class="text-2xl font-['Noto_Serif'] text-[var(--purple)] mb-2">Премиум</h3>
+        <div class="text-4xl font-bold text-[var(--hot-pink)] mb-6">
+          от 35 000 <span class="text-lg">сом</span>
+        </div>
+        <ul class="package-list">
+          <li>3+ аниматора (2+ часа)</li>
+          <li>Три и более программ</li>
+          <li>Полное оформление помещения</li>
+          <li>Профессиональная фотозона</li>
+          <li>Видеосъёмка</li>
+          <li>Персонализированный сценарий</li>
+          <li>Для 25–50+ детей</li>
+          <li>Профессиональное звуковое оборудование</li>
+        </ul>
+        <button class="btn-primary w-full py-3 rounded-xl mt-6 uppercase tracking-wider">Выбрать</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ANIMATORS SECTION -->
+<section class="py-24 bg-[var(--paper)]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16 fade-in">
+      <span class="tag mb-4 inline-block">Наша команда</span>
+      <h2 class="text-4xl md:text-5xl font-bold font-['Noto_Serif'] text-[var(--purple)] mb-4">Профессиональные аниматоры</h2>
+      <div class="divider-gold"><span class="divider-icon"><i class="fas fa-star"></i></span></div>
+      <p class="text-gray-600">Опытные специалисты, которые знают, как развеселить любого ребёнка</p>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="animator-card fade-in">
+        <div class="animator-avatar">👑</div>
+        <h3 class="text-lg font-['Noto_Serif'] text-[var(--purple)] font-semibold mb-1">Виктория</h3>
+        <p class="text-sm text-gray-500 mb-2">Королева праздников</p>
+        <p class="text-xs text-gray-400">Специалист по принцессам и волшебным сказкам. 8 лет опыта</p>
+      </div>
+      <div class="animator-card fade-in">
+        <div class="animator-avatar">🦸</div>
+        <h3 class="text-lg font-['Noto_Serif'] text-[var(--purple)] font-semibold mb-1">Максим</h3>
+        <p class="text-sm text-gray-500 mb-2">Супергерой</p>
+        <p class="text-xs text-gray-400">Мастер активных игр и квестов. Любит энергичные программы</p>
+      </div>
+      <div class="animator-card fade-in">
+        <div class="animator-avatar">🎭</div>
+        <h3 class="text-lg font-['Noto_Serif'] text-[var(--purple)] font-semibold mb-1">Анна</h3>
+        <p class="text-sm text-gray-500 mb-2">Актриса</p>
+        <p class="text-xs text-gray-400">Театральные постановки и импровизация. 6 лет в профессии</p>
+      </div>
+      <div class="animator-card fade-in">
+        <div class="animator-avatar">🤡</div>
+        <h3 class="text-lg font-['Noto_Serif'] text-[var(--purple)] font-semibold mb-1">Сергей</h3>
+        <p class="text-sm text-gray-500 mb-2">Клоун</p>
+        <p class="text-xs text-gray-400">Весёлые номера и фокусы. Специалист по малышам 2–5 лет</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS SECTION -->
+<section class="py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16 fade-in">
+      <span class="tag mb-4 inline-block">Процесс</span>
+      <h2 class="text-4xl md:text-5xl font-bold font-['Noto_Serif'] text-[var(--purple)] mb-4">Как мы работаем</h2>
+      <div class="divider-gold"><span class="divider-icon"><i class="fas fa-star"></i></span></div>
+    </div>
+    <div class="max-w-3xl mx-auto">
+      <div class="process-step fade-in">
+        <div class="process-number">1</div>
+        <div>
+          <h3 class="text-xl font-['Noto_Serif'] text-[var(--purple)] font-semibold mb-2">Звонок и консультация</h3>
+          <p class="text-gray-600">Позвоните нам или оставьте заявку. Обсудим дату, возраст детей, тематику и бюджет. Ответим на все вопросы</p>
+        </div>
+      </div>
+      <div class="process-step fade-in">
+        <div class="process-number">2</div>
+        <div>
+          <h3 class="text-xl font-['Noto_Serif'] text-[var(--purple)] font-semibold mb-2">Подбор программы</h3>
+          <p class="text-gray-600">Предложим идеальный пакет и шоу-программу. Расскажем о каждом аниматоре. Согласуем все детали</p>
+        </div>
+      </div>
+      <div class="process-step fade-in">
+        <div class="process-number">3</div>
+        <div>
+          <h3 class="text-xl font-['Noto_Serif'] text-[var(--purple)] font-semibold mb-2">Договор и оплата</h3>
+          <p class="text-gray-600">Подпишем договор, обсудим условия. Предоплата 50%, остаток в день праздника</p>
+        </div>
+      </div>
+      <div class="process-step fade-in">
+        <div class="process-number">4</div>
+        <div>
+          <h3 class="text-xl font-['Noto_Serif'] text-[var(--purple)] font-semibold mb-2">Праздник!</h3>
+          <p class="text-gray-600">Приезжаем за 30 минут до начала. Настраиваем оборудование, оформляем помещение. Проводим незабываемый праздник!</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS SECTION -->
+<section class="py-24 bg-[var(--paper)]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16 fade-in">
+      <span class="tag mb-4 inline-block">Отзывы</span>
+      <h2 class="text-4xl md:text-5xl font-bold font-['Noto_Serif'] text-[var(--purple)] mb-4">Что говорят мамы</h2>
+      <div class="divider-gold"><span class="divider-icon"><i class="fas fa-star"></i></span></div>
+    </div>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="review-card fade-in">
+        <div class="flex items-center gap-1 mb-3 text-[var(--gold)]">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="text-gray-700 mb-4">Огромное спасибо Carnaval Show! Дочка просила принцесс, и Виктория была просто волшебницей. Все дети были в восторге, а мы спокойны. Рекомендуем!</p>
+        <div class="font-semibold text-[var(--purple)]">Алина М.</div>
+        <div class="text-sm text-gray-500">День рождения, 7 лет</div>
+      </div>
+      <div class="review-card fade-in">
+        <div class="flex items-center gap-1 mb-3 text-[var(--gold)]">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="text-gray-700 mb-4">Выпускной в саду прошёл на 5+! Аниматоры были профессиональны, дети не скучали ни минуты. Оформление красивое, фотозона супер. Спасибо!</p>
+        <div class="font-semibold text-[var(--purple)]">Наталья К.</div>
+        <div class="text-sm text-gray-500">Выпускной, детский сад</div>
+      </div>
+      <div class="review-card fade-in">
+        <div class="flex items-center gap-1 mb-3 text-[var(--gold)]">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="text-gray-700 mb-4">Сын боялся клоунов, но Сергей был так добр и внимателен! Превратил страх в смех. Лучший праздник в его жизни. Спасибо за профессионализм!</p>
+        <div class="font-semibold text-[var(--purple)]">Ирина Т.</div>
+        <div class="text-sm text-gray-500">День рождения, 4 года</div>
+      </div>
+      <div class="review-card fade-in">
+        <div class="flex items-center gap-1 mb-3 text-[var(--gold)]">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="text-gray-700 mb-4">Организовали праздник для 30 детей. Всё прошло идеально! Аниматоры держали внимание, оформление красивое, цена справедливая. Спасибо!</p>
+        <div class="font-semibold text-[var(--purple)]">Марат Б.</div>
+        <div class="text-sm text-gray-500">Корпоративный праздник</div>
+      </div>
+      <div class="review-card fade-in">
+        <div class="flex items-center gap-1 mb-3 text-[var(--gold)]">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="text-gray-700 mb-4">Новогодняя ёлка была просто сказкой! Дед Мороз, Снегурочка, квесты, подарки. Дети говорили об этом неделю. Спасибо за волшебство!</p>
+        <div class="font-semibold text-[var(--purple)]">Елена С.</div>
+        <div class="text-sm text-gray-500">Новогодняя ёлка</div>
+      </div>
+      <div class="review-card fade-in">
+        <div class="flex items-center gap-1 mb-3 text-[var(--gold)]">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="text-gray-700 mb-4">Заказали аниматора на час для домашнего праздника. Максим был энергичен, весел, все дети прыгали от радости. Цена адекватная. Спасибо!</p>
+        <div class="font-semibold text-[var(--purple)]">Дарья Л.</div>
+        <div class="text-sm text-gray-500">Домашний праздник</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ SECTION -->
+<section class="py-24 bg-white">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16 fade-in">
+      <span class="tag mb-4 inline-block">FAQ</span>
+      <h2 class="text-4xl md:text-5xl font-bold font-['Noto_Serif'] text-[var(--purple)] mb-4">Часто задаваемые вопросы</h2>
+      <div class="divider-gold"><span class="divider-icon"><i class="fas fa-star"></i></span></div>
+    </div>
+    <div class="space-y-4">
+      <div class="faq-item fade-in">
+        <div class="faq-question">
+          <span>Сколько аниматоров приедет на праздник?</span>
+          <div class="faq-icon"><i class="fas fa-chevron-down"></i></div>
+        </div>
+        <div class="faq-answer">
+          <p>Зависит от выбранного пакета. Эконом: 1 аниматор. Стандарт: 2 аниматора. Премиум: 3+ аниматора. Для больших компаний (50+ детей) можем отправить дополнительных специалистов.</p>
+        </div>
+      </div>
+
+      <div class="faq-item fade-in">
+        <div class="faq-question">
+          <span>Можно ли провести праздник дома?</span>
+          <div class="faq-icon"><i class="fas fa-chevron-down"></i></div>
+        </div>
+        <div class="faq-answer">
+          <p>Да, конечно! Мы проводим праздники дома, в кафе, ресторанах, детских центрах и школах. Нужно только место для движения (минимум 20 кв.м) и розетка для оборудования.</p>
+        </div>
+      </div>
+
+      <div class="faq-item fade-in">
+        <div class="faq-question">
+          <span>Что если ребёнок испугается аниматора?</span>
+          <div class="faq-icon"><i class="fas fa-chevron-down"></i></div>
+        </div>
+        <div class="faq-answer">
+          <p>Наши аниматоры опытны в работе с застенчивыми и пугливыми детьми. Они начинают медленно, дают время привыкнуть, не навязывают общение. Если ребёнок совсем не хочет участвовать — это нормально, мы просто развлекаем остальных.</p>
+        </div>
+      </div>
+
+      <div class="faq-item fade-in">
+        <div class="faq-question">
+          <span>Входит ли оформление в пакет?</span>
+          <div class="faq-icon"><i class="fas fa-chevron-down"></i></div>
+        </div>
+        <div class="faq-answer">
+          <p>Эконом: только музыка и игры. Стандарт: шары, гирлянды, фотозона. Премиум: полное оформление помещения, профессиональная фотозона, видеосъёмка. Дополнительное оформление можно заказать отдельно.</p>
+        </div>
+      </div>
+
+      <div class="faq-item fade-in">
+        <div class="faq-question">
+          <span>Какой минимальный возраст детей?</span>
+          <div class="faq-icon"><i class="fas fa-chevron-down"></i></div>
+        </div>
+        <div class="faq-answer">
+          <p>Мы работаем с детьми от 2 лет. Для малышей 2–3 лет рекомендуем программы с мягкими персонажами и спокойными играми. Для детей 4–14 лет есть активные и интерактивные программы.</p>
+        </div>
+      </div>
+
+      <div class="faq-item fade-in">
+        <div class="faq-question">
+          <span>Как забронировать праздник?</span>
+          <div class="faq-icon"><i class="fas fa-chevron-down"></i></div>
+        </div>
+        <div class="faq-answer">
+          <p>Позвоните нам (+996 771 631 771), напишите в WhatsApp или оставьте заявку на сайте. Обсудим детали, согласуем дату и время. Подпишем договор, внесите предоплату 50% — и праздник забронирован!</p>
+        </div>
+      </div>
+
+      <div class="faq-item fade-in">
+        <div class="faq-question">
+          <span>Какая скидка для именинника?</span>
+          <div class="faq-icon"><i class="fas fa-chevron-down"></i></div>
+        </div>
+        <div class="faq-answer">
+          <p>Скидка 15% для именинника при предъявлении паспорта. Скидка действует при бронировании от 2 недель. Применяется к стоимости пакета (не включает дополнительные услуги).</p>
+        </div>
+      </div>
+
+      <div class="faq-item fade-in">
+        <div class="faq-question">
+          <span>Можно ли изменить программу в день праздника?</span>
+          <div class="faq-icon"><i class="fas fa-chevron-down"></i></div>
+        </div>
+        <div class="faq-answer">
+          <p>Да, в пределах разумного. Если дети просят другую программу или нужны небольшие изменения — аниматоры адаптируются. Но кардинальные изменения лучше обсудить заранее.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING SECTION -->
+<section id="booking" class="py-24 bg-[var(--paper)]">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16 fade-in">
+      <span class="tag mb-4 inline-block">Бронирование</span>
+      <h2 class="text-4xl md:text-5xl font-bold font-['Noto_Serif'] text-[var(--purple)] mb-4">Заказать праздник</h2>
+      <div class="divider-gold"><span class="divider-icon"><i class="fas fa-star"></i></span></div>
+      <p class="text-gray-600">Оставьте заявку — мы перезвоним и подберём идеальную программу</p>
+    </div>
+    <div class="max-w-2xl mx-auto booking-form fade-in">
+      <form action="#" method="POST">
+        <div class="grid md:grid-cols-2 gap-4 mb-4">
+          <input type="text" placeholder="Ваше имя" required>
+          <input type="tel" placeholder="Номер телефона" required>
+        </div>
+        <div class="grid md:grid-cols-2 gap-4 mb-4">
+          <input type="date" placeholder="Дата праздника" required>
+          <select required>
+            <option value="" disabled selected>Возраст ребёнка</option>
+            <option>2–4 года</option>
+            <option>5–7 лет</option>
+            <option>8–10 лет</option>
+            <option>11–14 лет</option>
+          </select>
+        </div>
+        <div class="grid md:grid-cols-2 gap-4 mb-4">
+          <select required>
+            <option value="" disabled selected>Тип праздника</option>
+            <option>День рождения</option>
+            <option>Выпускной</option>
+            <option>Новый год</option>
+            <option>Корпоратив с детской зоной</option>
+            <option>Другое</option>
+          </select>
+          <select required>
+            <option value="" disabled selected>Количество детей</option>
+            <option>до 10</option>
+            <option>10–25</option>
+            <option>25–50</option>
+            <option>50+</option>
+          </select>
+        </div>
+        <div class="mb-4">
+          <label class="flex items-center gap-2 text-sm text-gray-600 mb-2">
+            <input type="checkbox" class="w-4 h-4 rounded border-[var(--hot-pink)]">
+            Нужно оформление и декор
+          </label>
+          <label class="flex items-center gap-2 text-sm text-gray-600">
+            <input type="checkbox" class="w-4 h-4 rounded border-[var(--hot-pink)]">
+            Именинник — скидка 15%
+          </label>
+        </div>
+        <textarea rows="3" placeholder="Пожелания по программе, персонажи, тематика..." class="mb-6"></textarea>
+        <button type="submit" class="btn-primary w-full py-4 rounded-xl text-base uppercase tracking-wider font-bold">
+          Отправить заявку
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="py-16 bg-[var(--deep-purple)] text-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid md:grid-cols-3 gap-12 mb-12">
+      <div>
+        <div class="flex items-center gap-2 mb-4">
+          <span class="text-2xl">🎪🎭✨</span>
+          <h3 class="text-2xl font-['Noto_Serif'] text-white">Carnaval Show</h3>
+        </div>
+        <p class="text-gray-400 text-sm leading-relaxed">Организация детских праздников в Бишкеке. Аниматоры, шоу-программы, оформление, дни рождения, выпускные. 15+ лет опыта, 500+ проведённых праздников.</p>
+      </div>
+      <div>
+        <h4 class="text-lg font-['Noto_Serif'] text-[var(--gold)] mb-4">Контакты</h4>
+        <div class="space-y-3 text-sm text-gray-400">
+          <div><i class="fas fa-map-marker-alt text-[var(--gold)] w-5 mr-2"></i>ул. Джунусалиева, 173</div>
+          <div><i class="fas fa-phone text-[var(--gold)] w-5 mr-2"></i>+996 771 631 771</div>
+          <div><i class="fas fa-phone text-[var(--gold)] w-5 mr-2"></i>+996 555 304 010</div>
+          <div><i class="fas fa-phone text-[var(--gold)] w-5 mr-2"></i>+996 500 304 010</div>
+          <div><i class="fas fa-envelope text-[var(--gold)] w-5 mr-2"></i>CarnavalShow@bk.ru</div>
+          <div><i class="fab fa-instagram text-[var(--gold)] w-5 mr-2"></i>@carnavalshow.kg</div>
+        </div>
+      </div>
+      <div>
+        <h4 class="text-lg font-['Noto_Serif'] text-[var(--gold)] mb-4">Быстрые ссылки</h4>
+        <div class="space-y-3">
+          <a href="tel:+996771631771" class="btn-primary block text-center px-6 py-3 rounded-xl text-sm uppercase tracking-wider mb-3">📞 Позвонить</a>
+          <a href="https://wa.me/996771631771?text=Привет!%20Хочу%20заказать%20праздник" target="_blank" class="btn-gold block text-center px-6 py-3 rounded-xl text-sm uppercase tracking-wider mb-3">💬 WhatsApp</a>
+          <a href="https://www.instagram.com/carnavalshow.kg/" target="_blank" class="btn-outline block text-center px-6 py-3 rounded-xl text-sm uppercase tracking-wider">Instagram</a>
+        </div>
+      </div>
+    </div>
+    <div class="rounded-2xl overflow-hidden border border-white border-opacity-10 mb-8">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2924.5!2d74.623168!3d42.84164!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDLCsDUwJzI5LjkiTiA3NMKwMzcnMjMuNCJF!5e0!3m2!1sru!2skg!4v1" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+    <div class="text-center">
+      <a href="https://www.instagram.com/fountaine_ai/" target="_blank" class="fountaine-footer mb-4">
+        <i class="fab fa-instagram"></i> Created by @Fountaine_AI
+      </a>
+      <div class="text-gray-500 text-xs border-t border-white border-opacity-10 pt-8 mt-4">
+        &copy; 2026 Carnaval Show. Все права защищены. | Сайт создан <a href="https://www.instagram.com/fountaine_ai/" target="_blank" class="text-[var(--gold)] hover:underline">@Fountaine_AI</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- MOBILE STICKY BUTTONS -->
+<div class="mobile-sticky">
+  <a href="tel:+996771631771" class="btn-primary rounded-xl">
+    <i class="fas fa-phone"></i>
+    <span>Позвонить</span>
+  </a>
+  <a href="#booking" class="btn-gold rounded-xl">
+    <i class="fas fa-calendar-check"></i>
+    <span>Заказать</span>
+  </a>
+  <a href="https://wa.me/996771631771?text=Привет!%20Хочу%20заказать%20праздник" target="_blank" class="btn-gold rounded-xl">
+    <i class="fab fa-whatsapp"></i>
+    <span>WhatsApp</span>
+  </a>
+</div>
+
+<script>
+// THEATER CURTAIN SPLASH SCREEN
+window.addEventListener('load', () => {
+  setTimeout(() => {
+    document.getElementById('splashScreen').style.display = 'none';
+  }, 4000);
+});
+
+// RATING COUNTER ANIMATION
+function animateRating() {
+  const ratingElement = document.getElementById('ratingValue');
+  const targetRating = 5.0;
+  const duration = 2000;
+  const startTime = Date.now();
+  
+  function updateRating() {
+    const elapsed = Date.now() - startTime;
+    const progress = Math.min(elapsed / duration, 1);
+    const currentRating = (targetRating * progress).toFixed(1);
+    ratingElement.textContent = currentRating;
+    if (progress < 1) requestAnimationFrame(updateRating);
+  }
+  updateRating();
+}
+
+setTimeout(() => { animateRating(); }, 3000);
+
+// NAVBAR SCROLL + COLOR CHANGE
+const navbar = document.getElementById('navbar');
+const navLogo = document.getElementById('navLogo');
+const navLinks = navbar.querySelectorAll('a:not(.fountaine-badge):not(.btn-gold)');
+const mobileBtn = document.getElementById('mobileMenuBtn');
+
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 50) {
+    navbar.classList.add('scrolled');
+    navLogo.classList.remove('text-white');
+    navLogo.classList.add('text-gold-gradient');
+    navLinks.forEach(l => { l.classList.remove('text-white'); l.classList.add('text-gray-700'); });
+    mobileBtn.classList.remove('text-white');
+    mobileBtn.classList.add('text-[var(--hot-pink)]');
+  } else {
+    navbar.classList.remove('scrolled');
+    navLogo.classList.add('text-white');
+    navLogo.classList.remove('text-gold-gradient');
+    navLinks.forEach(l => { l.classList.add('text-white'); l.classList.remove('text-gray-700'); });
+    mobileBtn.classList.add('text-white');
+    mobileBtn.classList.remove('text-[var(--hot-pink)]');
+  }
+});
+
+// MOBILE MENU
+const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+const mobileMenu = document.getElementById('mobileMenu');
+mobileMenuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+mobileMenu.querySelectorAll('a').forEach(l => l.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+
+// FADE-IN ANIMATION
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
+}, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+document.querySelectorAll('.grid > .fade-in').forEach((el, i) => { el.style.transitionDelay = (i * 0.1) + 's'; });
+
+// FAQ ACCORDION
+document.querySelectorAll('.faq-item').forEach(item => {
+  item.addEventListener('click', () => {
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+    item.classList.add('active');
+  });
+});
+</script>
+</body>
+</html>
