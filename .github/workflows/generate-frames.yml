@@ -1,0 +1,90 @@
+name: Генерация кадров
+
+# Запускается вручную кнопкой "Run workflow" — работает и с телефона:
+# из приложения GitHub (Actions -> Генерация кадров -> Run workflow) или из браузера.
+on:
+  workflow_dispatch:
+    inputs:
+      scenario:
+        description: 'Только сценарии, содержащие этот текст (пусто = все)'
+        required: false
+        default: ''
+      limit:
+        description: 'Максимум кадров за запуск (пусто = все)'
+        required: false
+        default: ''
+      model:
+        description: 'Модель Replicate'
+        required: false
+        default: 'black-forest-labs/flux-kontext-pro'
+      aspect:
+        description: 'Соотношение сторон'
+        required: false
+        default: '9:16'
+      force:
+        description: 'Перегенерировать кадры, которые уже есть'
+        type: boolean
+        required: false
+        default: false
+      commit:
+        description: 'Закоммитить кадры в ветку'
+        type: boolean
+        required: false
+        default: true
+
+jobs:
+  frames:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Проверка входных файлов
+        run: |
+          test -f skeleton-shorts-prompts.md || { echo "::error::Нет файла skeleton-shorts-prompts.md"; exit 1; }
+          test -f reference.png || { echo "::error::Нет файла reference.png — загрузи его в корень репозитория"; exit 1; }
+
+      - name: Генерация
+        env:
+          REPLICATE_API_TOKEN: ${{ secrets.REPLICATE_API_TOKEN }}
+          SCENARIO: ${{ inputs.scenario }}
+          LIMIT: ${{ inputs.limit }}
+          MODEL: ${{ inputs.model }}
+          ASPECT: ${{ inputs.aspect }}
+          FORCE: ${{ inputs.force }}
+        run: |
+          if [ -z "$REPLICATE_API_TOKEN" ]; then
+            echo "::error::Нет секрета REPLICATE_API_TOKEN (Settings -> Secrets and variables -> Actions)"
+            exit 1
+          fi
+          args=(--model "$MODEL" --aspect "$ASPECT")
+          if [ -n "$SCENARIO" ]; then args+=(--only "$SCENARIO"); fi
+          if [ -n "$LIMIT" ]; then args+=(--limit "$LIMIT"); fi
+          if [ "$FORCE" = "true" ]; then args+=(--force); fi
+          node generate-frames.js "${args[@]}"
+
+      - name: Кадры как артефакт (скачивается с телефона)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: frames
+          path: frames/
+          if-no-files-found: warn
+
+      - name: Коммит в ветку
+        if: ${{ always() && inputs.commit }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add frames 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "Новых кадров нет — коммитить нечего"
+          else
+            git commit -m "Кадры: генерация из skeleton-shorts-prompts.md"
+            git push origin HEAD:${{ github.ref_name }}
+          fi

@@ -1,0 +1,13 @@
+{
+  "name": "carnavalshow-frames",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Генерация кадров для Shorts через Replicate (FLUX + референс)",
+  "scripts": {
+    "frames": "node generate-frames.js",
+    "frames:dry": "node generate-frames.js --dry-run"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
